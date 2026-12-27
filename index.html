@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple Brigade</title>
+<link rel="stylesheet" href="brigade.css">
+</head>
+<body>
+<main>
+<header>
+<h1><span class="apple"></span>Apple <em>Brigade</em></h1>
+<section id="stats">
+<div title="Village lives"><svg viewBox="0 0 32 32"><path fill="#ff4559" stroke="#951f35" stroke-width="2" d="M16 29Q-5 15 4 6Q10 1 16 8Q22 1 28 6Q37 15 16 29Z"/><path d="M6 12Q6 8 10 8" stroke="white" fill="none" stroke-width="3" stroke-linecap="round"/></svg><b id="life"></b></div>
+<div title="Coins"><i></i><b id="cash"></b></div>
+<div><svg viewBox="0 0 32 32"><path stroke="#fff4d2" stroke-width="3" stroke-linecap="round" d="M6 4V29"/><path fill="#ffac2e" d="M8 5C16 1 21 10 29 5L25 12L29 19C21 24 16 15 8 19Z"/></svg>Wave <b id="wave"></b></div>
+</section>
+<nav><button id="help" aria-label="How to play">?</button>
+<button id="sound" aria-label="Sound"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M3 11H9L17 4V28L9 21H3Z"/><path id="volume" d="M21 11Q26 16 21 21M25 6Q34 16 25 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
+<button id="pause" aria-label="Pause"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M6 5H13V27H6ZM19 5H26V27H19Z"/></svg></button></nav>
+</header>
+<div id="board">
+<svg id="roads" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div id="cottages"></div>
+<svg id="tiles" viewBox="0 0 1672 941" preserveAspectRatio="none" aria-hidden="true"></svg>
+<canvas width="1672" height="941"></canvas>
+<div id="roofs"></div>
+<div id="plots"></div>
+</div>
+<button id="realms"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12H22"/></svg>Realms</button><span id="realmName"></span>
+<button id="store" title="Household items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 9V21H20V9M9 21V14H15V21M5 3H19L22 9Q19 13 15 9Q12 13 9 9Q5 13 2 9Z"/></svg>Shop</button>
+<button id="overview" aria-label="Show whole map" title="Map overview (M) · Pan with WASD or arrow keys" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 5L9 2L15 5L22 2V19L15 22L9 19L2 22ZM9 2V19M15 5V22"/></svg></button>
+<div id="actions"><button id="village">Village</button><button id="traps">Traps</button><button id="burst"></button></div><span id="forecast"></span>
+<footer>
+<div id="hint" role="status">Choose a defender, then tap a rooftop</div>
+<div id="dock"><div id="team"></div><button id="start" class="go"></button></div>
+</footer>
+</main>
+<dialog><button id="close" aria-label="Close">×</button><div id="content"></div></dialog>
+<script src="village.js"></script>
+<script src="workshop.js"></script>
+<script src="realms.js"></script>
+<script src="camera.js"></script>
+<script src="store.js"></script>
+<script src="expansion.js"></script><script src="brigade.js"></script>
+</body></html>

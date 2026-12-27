@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Lisa's Wild Run</title>
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none}
+body{margin:0;background:#171630;height:100dvh;display:grid;place-items:center;overflow:hidden}
+main{width:min(100vw,177.778dvh);position:relative}
+canvas{display:block;width:100%;image-rendering:pixelated}
+#pad{display:none;position:absolute;top:102%;width:100%;padding:0 4%;gap:3vw}
+button{color:white;background:#312647cc;border:3px solid #fff9;border-radius:20%;width:min(18vw,72px);aspect-ratio:1;font:bold 24px monospace}
+button[data-k="KeyX"]{margin-left:auto;background:#85481fee;color:#ffdf49}
+button:last-child{background:#d94163ea}
+button:active{transform:translateY(3px)}
+@media(pointer:coarse){main.active #pad{display:flex}}
+@media(pointer:coarse) and (orientation:landscape){main.active #pad{top:auto;bottom:1%;padding:0 2%}button{width:min(13dvh,70px)}}
+</style>
+<main><canvas width="480" height="270" aria-label="Lisa's Wild Run. Press Enter to play. Move with arrows, jump with Space, throw stars with X, pause with Escape."></canvas><div id="pad"><button data-k="ArrowLeft">◀</button><button data-k="ArrowRight">▶</button><button data-k="KeyX" aria-label="Throw star">★</button><button data-k="Space" aria-label="Jump">▲</button></div></main>
+<script src="levels.js"></script><script src="bosses.js"></script><script src="game.js"></script>
+</html>
